@@ -4,7 +4,7 @@
 
 html {
   min-width: 320px;
-  background: #f2f4ef;
+  background: #e7eee6;
 }
 
 body {
@@ -13,10 +13,10 @@ body {
   font-family: "Avenir Next", Avenir, "Segoe UI", sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  background-color: #f2f4ef;
+  background-color: #e7eee6;
   background-image:
-    radial-gradient(#d7dfd7 0.65px, transparent 0.65px),
-    linear-gradient(118deg, #f8f8f4 0%, #eff4ef 54%, #f6efeb 100%);
+    radial-gradient(rgba(67, 87, 72, 0.12) 0.65px, transparent 0.65px),
+    linear-gradient(126deg, #f8e5b7 0%, #f2d4c6 27%, #d8ead8 55%, #cfe7eb 79%, #e8dced 100%);
   background-size: 15px 15px, 100% 100%;
   background-attachment: fixed;
 }
