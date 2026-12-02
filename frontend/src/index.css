@@ -1,0 +1,40 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  background: #f2f4ef;
+}
+
+body {
+  margin: 0;
+  color: #202b28;
+  font-family: "Avenir Next", Avenir, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f2f4ef;
+  background-image:
+    radial-gradient(#d7dfd7 0.65px, transparent 0.65px),
+    linear-gradient(118deg, #f8f8f4 0%, #eff4ef 54%, #f6efeb 100%);
+  background-size: 15px 15px, 100% 100%;
+  background-attachment: fixed;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+::selection {
+  color: #fff;
+  background: #bc573d;
+}
